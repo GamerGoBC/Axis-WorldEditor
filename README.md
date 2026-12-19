@@ -1,5 +1,5 @@
 <div align="center">
-Please, create issues on Discord: https://discord.com/invite/YRd7ech9cN. I check GitHub once a month
+Please, create issues on Discord: https://discord.com/invite/YRd7ech9cN. I check GitHub once a month<br><br>
     
 ![[Axis banner - image]](https://github.com/GamerGoBC/Hyper-Login/blob/main/9.png?raw=true)
 
