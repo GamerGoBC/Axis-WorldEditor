@@ -1,3 +1,5 @@
+Please, create issues on Discord: https://discord.com/invite/YRd7ech9cN. I check GitHub once a month
+
 <div align="center">
 
 ![[Axis banner - image]](https://github.com/GamerGoBC/Hyper-Login/blob/main/9.png?raw=true)
